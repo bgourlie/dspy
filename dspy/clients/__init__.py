@@ -78,7 +78,7 @@ litellm.telemetry = False
 litellm.cache = None  # By default we disable litellm cache and use DSPy on-disk cache.
 
 DSPY_CACHE = Cache(
-    enable_disk_cache=True,
+    enable_disk_cache=False,
     enable_memory_cache=True,
     disk_cache_dir=DISK_CACHE_DIR,
     disk_size_limit_bytes=DISK_CACHE_LIMIT,
